@@ -60,11 +60,11 @@ Fst (hT=0.5, hS=0.3):
   Fst = 0.4000
 
 Wright-Fisher drift, p0=0.5, 2N=20, seed=12345, 5 generations:
-  p' = 0.4500   seed' = 24224
-  p' = 0.4000   seed' = 29426
-  p' = 0.5000   seed' = 19571
-  p' = 0.6000   seed' = 32745
-  p' = 0.5000   seed' = 27958
+  p' = 0.5500   seed' = 1563648791
+  p' = 0.5500   seed' = 523643998
+  p' = 0.4500   seed' = 534332894
+  p' = 0.3000   seed' = 86470894
+  p' = 0.4500   seed' = 326406727
 
 Linkage disequilibrium (pAB=0.3, pA=0.5, pB=0.5):
   D = 0.0500   D' = 0.2000   r2 = 0.0400
